@@ -1,0 +1,30 @@
+对捐赠的个人和公司表示感谢（按金额和捐赠时间两个因素降序排列）：
+
+如有捐赠意向的朋友，请捐赠到支付宝账号：yang-shangchuan@qq.com 或 招商银行卡号：6225 8893 1767 4283，账户名：杨尚川，可通过手机号跟我联系：17767131919
+
+![ 微信二维码扫描捐赠](http://apdplat.org/word/images/weixin.jpg)
+![支付宝二维码捐赠](http://apdplat.org/word/images/alipay.jpg)
+
+1、[100offer](http://100offer.com/)：100offer捐赠4200。
+
+2、上海宝贤信息技术有限公司：宝贤信息创始人「张克明」支付宝捐赠2015。
+
+3、[火石](http://www.firestone-link.com/)：火石创始人「杨红飞」捐赠微信红包600。
+
+4、[兰科集团](http://www.all58.com/)：兰科集团创始人「蓝方力」捐赠微信红包200。
+
+5、[酷云互动](http://www.kuyun.com/)：酷云互动首席科学家「陆承恩」支付宝捐赠200。
+
+6、兰州腾迪网络科技有限公司：腾迪网络创始人「唐峰」支付宝捐赠200。
+
+7、[微瑞思创](http://weiresearch.com)：微瑞思创CTO「夏振宇」支付宝捐赠200。
+
+8、[17RUNNER](http://www.17runner.com/)：17RUNNER站长「江中炼」捐赠微信红包100。
+
+9、[去哪儿网](http://www.qunar.com/)：去哪儿网高级工程师「李荣强」支付宝捐赠100。
+
+10、[聚财猫](https://www.jucaicat.com/)：聚财猫高级工程师「方帮民」支付宝捐赠80。
+
+11、[辽宁中科信](http://www.lnzkx.com/)：辽宁中科信CTO「王新贺」捐赠微信红包20。
+
+12、[微鲸科技](http://www.whaley.cn/)：微鲸科技算法工程师「刘强」捐赠微信红包20。
