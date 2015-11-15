@@ -1,4 +1,4 @@
-如有捐赠意向的朋友，请捐赠到支付宝账号：yang-shangchuan@qq.com 或 微信账号：yang-shangchuan 或 招商银行卡号：6225 8893 1767 4283，账户名：杨尚川，可通过手机号跟我联系：17767131919
+如有捐赠意向的朋友，请捐赠到支付宝账号：yang-shangchuan@qq.com 或 微信账号：yang-shangchuan 或 招商银行卡号：6225 8893 1767 4283，账户名：杨尚川
 
 ![ 微信二维码扫描捐赠](http://apdplat.org/word/images/weixin.jpg)
 ![支付宝二维码捐赠](http://apdplat.org/word/images/alipay.jpg)
