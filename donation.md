@@ -23,7 +23,7 @@
 
 9、[滴滴](http://www.xiaojukeji.com/)：滴滴架构师「刘永波」捐赠微信红包200。
 
-10、[极点创新软件](http://www.jdcxsoft.com/)：极点创新软件创始人支付宝捐赠200。
+10、[极点创新软件](http://www.jdcxsoft.com/)：极点创新软件创始人「邹力」支付宝捐赠200。
 
 11、[17RUNNER](http://www.17runner.com/)：17RUNNER站长「江中炼」捐赠微信红包100。
 
